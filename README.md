@@ -2,9 +2,9 @@
 
 # Velocity Roblox Executor Keyless Luau VM (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD VELOCITY ROBLOX EXECUTOR KEYLESS LUAU VM — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://benesisgroup.com/r/velocity-executor)
+### [**⬇ DOWNLOAD VELOCITY ROBLOX EXECUTOR KEYLESS LUAU VM — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://rateclue.com/r/velocity-executor)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://benesisgroup.com/r/velocity-executor)](https://benesisgroup.com/r/velocity-executor)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://rateclue.com/r/velocity-executor)](https://rateclue.com/r/velocity-executor)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Velocity Roblox Executor Keyless Luau VM** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://benesisgroup.com/r/velocity-executor**](https://benesisgroup.com/r/velocity-executor)
+- **Direct Download & Setup Portal:** [**https://rateclue.com/r/velocity-executor**](https://rateclue.com/r/velocity-executor)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
