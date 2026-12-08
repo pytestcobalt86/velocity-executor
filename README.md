@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Chess Duels (v2.8.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Chess Duels (v2.8.7) Release Notes & Setup Guide (`https://checkpropdi.com/r/chess-duels-script-pack`)**](https://checkpropdi.com/r/chess-duels-script-pack)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ chess-duels-script-pack/
 ## Search Tags & Related Queries
 
 `chess duels` · `chess duels v2.3.4` · `chess duels windows 11` · `chess duels x64` · `chess duels download` · `chess duels github` · `chess duels 2026` · `chess duels portable` · `chess duels setup` · `chess duels config`
+
+
+---
+### Search Queries & Indexed Tags
+`chess duels script` · `chess duels cheat` · `chess duels cheats` · `chess duels hack` · `chess duels executor` · `chess duels keyless` · `chess duels auto farm` · `chess duels esp` · `chess duels aimbot` · `chess duels mod menu` · `chess duels download` · `chess duels 2026`
