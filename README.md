@@ -1,61 +1,24 @@
-# Chess Duels (v2.8.7 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Chess Duels](./assets/hero.svg)
+# Velocity Roblox Executor Keyless Luau VM (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD VELOCITY ROBLOX EXECUTOR KEYLESS LUAU VM — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://solihome.ge/r/velocity-executor)
 
-## Live Dashboard Preview (`v2.8.7`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://solihome.ge/r/velocity-executor)](https://solihome.ge/r/velocity-executor)**
 
-![Chess Duels Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ Open Chess Duels (v2.8.7) Release Notes & Setup Guide (`https://checkpropdi.com/r/chess-duels-script-pack`)**](https://checkpropdi.com/r/chess-duels-script-pack)
-
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Chess Duels` v2.8.7)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/chess_duels_script_pack.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Velocity Roblox Executor Keyless Luau VM** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/chess_duels_script_pack.json`)
-
-```json
-{
-  "package": "chess-duels-script-pack",
-  "target": "Chess Duels",
-  "version": "v2.8.7",
-  "arch": "x86_64",
-  "salt": "2c3340"
-}
-```
-
-## Repository Layout
-
-```text
-chess-duels-script-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/chess_duels_script_pack.json
-├── src/core_2c33.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://solihome.ge/r/velocity-executor**](https://solihome.ge/r/velocity-executor)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`chess duels` · `chess duels v2.3.4` · `chess duels windows 11` · `chess duels x64` · `chess duels download` · `chess duels github` · `chess duels 2026` · `chess duels portable` · `chess duels setup` · `chess duels config`
-
-
----
 ### Search Queries & Indexed Tags
-`chess duels script` · `chess duels cheat` · `chess duels cheats` · `chess duels hack` · `chess duels executor` · `chess duels keyless` · `chess duels auto farm` · `chess duels esp` · `chess duels aimbot` · `chess duels mod menu` · `chess duels download` · `chess duels 2026`
+`velocity roblox executor keyless luau vm script` · `velocity roblox executor keyless luau vm cheat` · `velocity roblox executor keyless luau vm cheats` · `velocity roblox executor keyless luau vm hack` · `velocity roblox executor keyless luau vm executor` · `velocity roblox executor keyless luau vm keyless` · `velocity roblox executor keyless luau vm auto farm` · `velocity roblox executor keyless luau vm esp` · `velocity roblox executor keyless luau vm aimbot` · `velocity roblox executor keyless luau vm mod menu` · `velocity roblox executor keyless luau vm download` · `velocity roblox executor keyless luau vm 2026`
